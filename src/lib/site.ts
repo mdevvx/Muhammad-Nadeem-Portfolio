@@ -674,7 +674,7 @@ export const products: {
     ],
     url: "https://disconotify.com",
     dashboardUrl: "https://dashboard.disconotify.com",
-    pricing: "Free, or $1.99/mo per server",
+    pricing: "Free, or $4.99/mo per server",
   },
   {
     name: "Discobi",
