@@ -415,6 +415,16 @@ export const reviews: Review[] = [
     endorsements: ["Professional", "Solution Oriented", "Committed to Quality"],
   },
   {
+    client: "Steve Moreland",
+    company: "Natures Pure Blend",
+    project: "Discord server manager",
+    rating: 5,
+    dates: "Feb 23 to Dec 14, 2026",
+    quote:
+      "First and foremost, Muhammad was honest. That's invaluable in this remote world. Next, he faithfully made suggestions and followed through without reminders. It was a real pleasure to work with him.",
+    endorsements: ["Committed to Quality", "Solution Oriented", "Clear Communicator"],
+  },
+  {
     client: "Davide Scaramella",
     project: "Discord setup and security hardening",
     rating: 5,
